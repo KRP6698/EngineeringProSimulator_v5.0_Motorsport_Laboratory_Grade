@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Engineering Pro Simulator v5.0 Motorsport Laboratory Grade</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="header">
+<h1>Engineering Pro Simulator v5.0 Motorsport Laboratory Grade</h1>
+<p>Professional Engine Engineering Platform</p>
+</div>
+
+<div class="main">
+
+<div class="left">
+
+<div class="panel">
+<h2>Engine Setup</h2>
+
+<label>Bore (mm)</label>
+<input id="bore" value="86">
+
+<label>Stroke (mm)</label>
+<input id="stroke" value="86">
+
+<label>Cylinders</label>
+<input id="cyl" value="4">
+
+<label>Compression Ratio</label>
+<input id="cr" value="11">
+
+<label>RPM</label>
+<input id="rpm" value="8000">
+
+<label>Boost (bar)</label>
+<input id="boost" value="0.5">
+
+<button onclick="simulate()">Run Simulation</button>
+<button onclick="saveData()">Save</button>
+<button onclick="loadData()">Load</button>
+<button onclick="backupData()">Backup</button>
+
+</div>
+
+<div class="panel">
+<h2>Engine Animation</h2>
+<img src="img/engine.svg">
+</div>
+
+</div>
+
+<div class="right">
+
+<div class="panel">
+<h2>Results</h2>
+<div id="results"></div>
+</div>
+
+<div class="panel chartPanel">
+<canvas id="chart"></canvas>
+</div>
+
+</div>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

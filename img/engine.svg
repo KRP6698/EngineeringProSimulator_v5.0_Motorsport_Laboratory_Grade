@@ -1,0 +1,11 @@
+
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+<rect x="50" y="50" width="200" height="100" fill="#333" stroke="#00f5d4" stroke-width="4"/>
+<circle cx="150" cy="120" r="30" fill="#111" stroke="#00f5d4" stroke-width="4">
+<animateTransform attributeName="transform" type="rotate"
+from="0 150 120" to="360 150 120" dur="1s" repeatCount="indefinite"/>
+</circle>
+<rect x="140" y="40" width="20" height="40" fill="#00f5d4">
+<animate attributeName="y" values="40;60;40" dur="0.5s" repeatCount="indefinite"/>
+</rect>
+</svg>
